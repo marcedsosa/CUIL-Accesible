@@ -1,0 +1,5 @@
+CUIL Accesible — código propio: GNU GPL versión 2 (LICENSE-GPL-2.txt).
+Autor: Marcelo Damián Sosa (Marcedsosa).
+Biblioteca incluida: pypdf 7.3.1, adaptada bajo el nombre privado _micuil_pdf; licencia BSD de tres cláusulas en lib/licenses/LICENSE. Se conserva el código fuente de la biblioteca y sus avisos.
+
+Adaptaciones 0.9.1: importaciones relativas y carga diferida de XMP para NVDA.
