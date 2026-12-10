@@ -6,7 +6,7 @@ Complemento gratuito para NVDA que facilita el cálculo estimado, la consulta of
 
 ## Estado
 
-Versión 0.9.2 beta, probada por su autor con NVDA 2026.3.2. El código fuente y el instalador están pendientes de publicación. Aún no hay una descarga pública disponible.
+Versión 0.9.2 beta, probada por su autor con NVDA 2026.3.2. La versión beta está disponible para descarga y su descarga ya ha sido comprobada por usuarios. La publicación y revisión del código fuente y de las licencias están pendientes de confirmación.
 
 El cálculo estimado no sustituye la constancia oficial de ANSES. Proyecto independiente, sin afiliación con ANSES ni NV Access.
 
